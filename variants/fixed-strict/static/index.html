@@ -478,10 +478,10 @@
           <div class="inst-section">
             <h3>NONAME / ACTIVE TESTING INTEGRATION</h3>
             <ol class="step-list">
-              <li>Point Active Testing at <code>http://192.168.1.98:8000/openapi.json</code> as the API spec.</li>
+              <li>Point Active Testing at <code>http://192.168.1.101:8000/openapi.json</code> as the API spec.</li>
               <li>Configure multi-user auth with the four demo accounts above.</li>
-              <li>Run the normal traffic script from the server first to establish a baseline:<br/><code>python3 ~/notes-test/normal_traffic.py --base-url http://192.168.1.98:8000 --duration 120</code></li>
-              <li>Then run the exploit script:<br/><code>python3 ~/notes-test/exploit_bola.py --base-url http://192.168.1.98:8000 --aggressive</code></li>
+              <li>Run the normal traffic script from the server first to establish a baseline:<br/><code>python3 ~/notes-test/normal_traffic.py --base-url http://192.168.1.101:8000 --duration 120</code></li>
+              <li>Then run the exploit script:<br/><code>python3 ~/notes-test/exploit_bola.py --base-url http://192.168.1.101:8000 --aggressive</code></li>
               <li>Active Testing should surface a BOLA finding on the <code>/api/notes/{id}</code> endpoints.</li>
             </ol>
           </div>

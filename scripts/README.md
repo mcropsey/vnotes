@@ -4,7 +4,7 @@ Scripts for the deliberately vulnerable **VNotes API** (FastAPI + SQLite,
 BOLA on by-ID note endpoints + weak hardcoded JWT secret). Security training
 lab only — point at your own lab instance.
 
-Default target: `http://192.168.1.98:8000` (container `vnotes`)
+Default target: `http://192.168.1.101:8000` (container `vnotes`)
 
 ## Seeded accounts (from `POST /api/seed`)
 
@@ -35,19 +35,19 @@ JWT secret (leaked in `app/auth.py`): `vnotes-weak-secret-for-lab-only-do-not-us
 pip install -r requirements.txt
 
 # 1. baseline traffic (learning period)
-python3 normal_traffic.py --base-url http://192.168.1.98:8000 --duration 120
+python3 normal_traffic.py --base-url http://192.168.1.101:8000 --duration 120
 
 # 2. enumerate the full API surface
-python3 enumerate_api.py --base-url http://192.168.1.98:8000
+python3 enumerate_api.py --base-url http://192.168.1.101:8000
 
 # 3. attacks
-python3 exploit_default_creds.py --base-url http://192.168.1.98:8000
-python3 exploit_jwt.py           --base-url http://192.168.1.98:8000
-python3 exploit_bola.py          --base-url http://192.168.1.98:8000 --aggressive
-python3 exploit_bola_delete.py   --base-url http://192.168.1.98:8000
+python3 exploit_default_creds.py --base-url http://192.168.1.101:8000
+python3 exploit_jwt.py           --base-url http://192.168.1.101:8000
+python3 exploit_bola.py          --base-url http://192.168.1.101:8000 --aggressive
+python3 exploit_bola_delete.py   --base-url http://192.168.1.101:8000
 
 # or everything in one shot
-./run_all.sh http://192.168.1.98:8000
+./run_all.sh http://192.168.1.101:8000
 ```
 
 ## API reference (12 endpoints)

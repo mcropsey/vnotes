@@ -6,7 +6,7 @@ seeded account. Reports status codes, what requires auth, and what data each
 endpoint exposes.
 
 Usage:
-  python enumerate_api.py --base-url http://192.168.1.98:8000
+  python enumerate_api.py --base-url http://192.168.1.101:8000
 """
 
 import argparse

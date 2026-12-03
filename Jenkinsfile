@@ -23,7 +23,7 @@ pipeline {
     }
 
     environment {
-        DEPLOY_HOST = '192.168.1.98'
+        DEPLOY_HOST = '192.168.1.101'
         DEPLOY_USER = 'mcropsey'
         DEPLOY_PATH = '/home/mcropsey/vnotes'
         TARGET_URL  = 'https://notes.cropseyit.com'

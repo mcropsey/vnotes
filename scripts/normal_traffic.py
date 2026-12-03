@@ -5,7 +5,7 @@ Generates realistic legitimate user behaviour so Noname / Akamai Active Testing
 can learn a normal baseline before the BOLA exploit is introduced.
 
 Usage:
-  python normal_traffic.py --base-url http://192.168.1.98:8000 --duration 120 --workers 4
+  python normal_traffic.py --base-url http://192.168.1.101:8000 --duration 120 --workers 4
 """
 
 import argparse

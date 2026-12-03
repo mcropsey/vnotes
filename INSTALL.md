@@ -71,6 +71,7 @@ Seeded accounts (see `scripts/README.md` for the full table):
 
 ## Notes
 
+- (Deploy host moved 2026-12-03 from .98 to 192.168.1.101, the vulnerable-apps Docker host.)
 - No Dockerfile existed on disk on the original host (`hv-rocky-linux-1` /
   192.168.1.98); this source tree was extracted from the running
   `vnotes:latest` image and the Dockerfile reconstructed from its build

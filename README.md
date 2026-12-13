@@ -15,6 +15,7 @@ training and tooling demos.
 |------|---------|
 | `app/` | FastAPI application (auth, notes CRUD, seed) |
 | `static/index.html` | Web UI |
+| `vnotes-openapi.json` | OpenAPI 3.1 spec for the 12 APIs (saved from the live app; it also serves `/openapi.json`) |
 | `Dockerfile`, `docker-compose.yml` | Container build/deploy |
 | `requirements.txt` | App dependencies |
 | `INSTALL.md` | Full install / deploy instructions |

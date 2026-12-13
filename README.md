@@ -49,4 +49,4 @@ See [`INSTALL.md`](INSTALL.md) for non-Docker options and configuration, and
   passwords get 422), so it is not deployed.
 
 Seeded accounts/passwords are identical in all. Swap with `./switch-variant.sh vulnerable|fixed|fixed-strict`;
-`app/` currently holds the **fixed** build.
+`app/` currently holds the **vulnerable** build (deployed to 192.168.1.101:8000).

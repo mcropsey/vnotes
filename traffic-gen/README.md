@@ -45,3 +45,14 @@ User-Agent and Bearer token.
    ```
 
 Point it only at your own lab instance. Set `VNOTES_BASE_URL` to use another host.
+
+## Ongoing learning
+
+`run_learning_slice.sh` sends a small batch of new consumers (default 25, set
+`LEARN_CONSUMERS` to change). Run it from cron so the API keeps learning:
+
+```
+10,40 * * * * /home/mcropsey/vnotes/traffic-gen/run_learning_slice.sh
+```
+
+Log: `logs/learning_slice.log`.

@@ -10,3 +10,6 @@ data/
 
 # Run logs (generated output)
 *.log
+
+# traffic-gen runtime logs
+traffic-gen/logs/

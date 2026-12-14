@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """VNotes learning warmup: many distinct-consumer journeys for Noname learning.
 
+POST /api/seed is not called: it adds 10 duplicate demo notes on every call.
+
 Each consumer = new account + login + normal note usage, with its own
 X-Forwarded-For IP, User-Agent and Bearer token.
 
@@ -57,6 +59,7 @@ def journey(base, tout):
     })
     user, pw = f"warm_{rnd()}", "GoodPass" + str(random.randint(1000, 9999)) + "!"
     try:
+        bump("health", s.get(f"{base}/health", timeout=tout).status_code)
         bump("stats", s.get(f"{base}/api/stats", timeout=tout).status_code)
         bump("public_recent_anon", s.get(f"{base}/api/notes/public/recent", timeout=tout).status_code)
         r = s.post(f"{base}/api/auth/register", json={"username": user, "email": f"{user}@mail.com", "password": pw}, timeout=tout)

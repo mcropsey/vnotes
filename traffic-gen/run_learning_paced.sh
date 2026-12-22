@@ -5,7 +5,7 @@
 # Log: logs/learning_paced.log
 set -u
 cd "$(dirname "$0")"
-BASE_URL="${VNOTES_BASE_URL:-http://notes.cropseyit.com}"
+BASE_URL="${VNOTES_BASE_URL:-http://notes-mikec.cropseyit.com:30000}"
 TOTAL="${1:-5000}"; CHUNK=100; PERIOD=180; ROUNDS=$(( (TOTAL + CHUNK - 1) / CHUNK ))
 mkdir -p logs; LOG=logs/learning_paced.log
 echo "$(date '+%F %T') start: $ROUNDS rounds x $CHUNK consumers -> $BASE_URL" >> "$LOG"

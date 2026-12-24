@@ -13,3 +13,4 @@ data/
 
 # traffic-gen runtime logs
 traffic-gen/logs/
+*.bak-*

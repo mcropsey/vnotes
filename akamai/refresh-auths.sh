@@ -7,7 +7,7 @@
 #
 # Required env:
 #   AT_TOKEN      platform bearer token (service-account token from /auth/token)
-#   AT_BASE       e.g. https://mikec-lab.nonamesec.com
+#   AT_BASE       e.g. https://michaelc-lab.nonamesec.com
 #   APP_ID        Active Testing application id
 #   ENV_ID        Active Testing environment id
 #   TARGET_URL    app base URL, e.g. https://notes.cropseyit.com
